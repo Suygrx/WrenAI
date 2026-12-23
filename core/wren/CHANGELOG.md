@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.19.1](https://github.com/Canner/WrenAI/compare/wren-v0.19.0...wren-v0.19.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **wren:** render EXTRACT, not date_part, in Trino model CTEs ([#2925](https://github.com/Canner/WrenAI/issues/2925)) ([76f4f4e](https://github.com/Canner/WrenAI/commit/76f4f4ee4e71a24c3563eed1de8ccca49bc3daed))
+* **wren:** skip Nullable wrapper for non-nullable types in ClickHouse CAST(NULL AS T) ([#2918](https://github.com/Canner/WrenAI/issues/2918)) ([3aa3405](https://github.com/Canner/WrenAI/commit/3aa34050e3429cd041b61d37d896c0e49cdf79f4))
+
 ## [0.19.0](https://github.com/Canner/WrenAI/compare/wren-v0.18.1...wren-v0.19.0) (2026-12-18)
 
 
